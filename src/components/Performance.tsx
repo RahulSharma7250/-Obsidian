@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import performanceVideo from '../assets/videos/Video5.mp4';
+import performanceVideo from '../assets/videos/video5.mp4';
 import { RevealContainer, RevealItem } from './CrazyScrollReveal';
 
 export default function Performance() {
