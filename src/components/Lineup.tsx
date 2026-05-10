@@ -15,7 +15,7 @@ const cars = [
 
 export default function Lineup() {
   return (
-    <section id="studio" className="relative py-24 px-8 md:px-16 overflow-hidden bg-black">
+    <section id="lineup" className="relative py-12 md:py-24 px-4 sm:px-8 md:px-16 overflow-hidden bg-black">
       {/* Blending Gradients */}
       <div className="absolute top-0 left-0 w-full h-48 bg-gradient-to-b from-black to-transparent z-10 pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-full h-48 bg-gradient-to-t from-black to-transparent z-10 pointer-events-none" />

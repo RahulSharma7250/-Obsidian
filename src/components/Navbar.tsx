@@ -17,7 +17,7 @@ export default function Navbar() {
       </div>
 
       <div className="hidden md:flex gap-12">
-        {['Machine', 'Vision', 'Technology', 'Experience', 'Studio'].map((item) => (
+        {['Machine', 'Vision', 'Technology', 'Experience', 'Lineup'].map((item) => (
           <a key={item} href={`#${item.toLowerCase()}`} className="font-sans text-[10px] tracking-[0.2em] uppercase opacity-50 hover:opacity-100 transition-opacity">
             {item}
           </a>
